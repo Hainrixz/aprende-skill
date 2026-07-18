@@ -1,16 +1,13 @@
 {
   "name": "aprende",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "EN: Reflect on the current conversation and save reusable learnings (memories, anti-patterns / Reflexion-style lessons, skill stubs, project-doc updates) with explicit confirmation. ES: Reflexiona sobre la conversación actual y guarda aprendizajes reusables (memorias, anti-patrones estilo Reflexion, stubs de skills, actualizaciones de project-docs) con confirmación explícita.",
   "author": {
     "name": "Hainrixz",
     "url": "https://github.com/Hainrixz"
   },
   "homepage": "https://github.com/Hainrixz/aprende-skill",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/Hainrixz/aprende-skill.git"
-  },
+  "repository": "https://github.com/Hainrixz/aprende-skill.git",
   "license": "MIT",
   "keywords": [
     "learning",

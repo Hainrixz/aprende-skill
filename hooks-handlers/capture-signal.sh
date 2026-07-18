@@ -43,10 +43,13 @@ case "$project_dir" in
   ""|"/"|" "*) exit 0 ;;
 esac
 
-# Convert /a/b/c -> -a-b-c. Matches Claude Code's project memory folder
-# convention (leading dash preserved).
-slug=$(printf '%s' "$project_dir" | sed 's|/|-|g')
-slug="${slug%-}"  # drop trailing dash if pwd had a trailing /
+# Slug the project path the SAME way Claude Code does: replace every
+# character that is not a letter or digit with '-'. This matters on Windows
+# (D:/proyectos_python/... -> D--proyectos-python-...) and for any path
+# containing '_', ':', '\' etc. A '/'-only replacement would mis-slug and
+# write signals to a folder /aprende never reads. Leading dash is preserved.
+slug=$(printf '%s' "$project_dir" | sed 's/[^A-Za-z0-9]/-/g')
+slug="${slug%-}"  # drop a single trailing dash (e.g. pwd had a trailing /)
 
 signals_dir="${HOME}/.claude/projects/${slug}"
 signals_file="${signals_dir}/.aprende-signals.md"

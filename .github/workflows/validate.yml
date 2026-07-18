@@ -86,3 +86,19 @@ jobs:
               bash hooks-handlers/capture-signal.sh
           grep -q "error-from-Bash" /tmp/aprende-ci2/.claude/projects/-tmp-aprende-ci2-proj/.aprende-signals.md
           echo "capture-signal.sh wrote expected signal"
+
+      - name: Slug regression — underscore path must map to alphanumeric slug
+        run: |
+          set -e
+          # A path with '_' must slug to '...-proyectos-python-proj' (every
+          # non-alphanumeric char -> '-'), matching Claude Code's folder
+          # convention. This FAILS on the old '/'-only replacement.
+          root=/tmp/aprende-ci3
+          slug="-tmp-aprende-ci3-proyectos-python-proj"
+          echo '{"tool_name":"Bash","tool_response":{"exit_code":1,"is_error":true}}' \
+            | CLAUDE_PROJECT_DIR="$root/proyectos_python/proj" HOME="$root" \
+              bash hooks-handlers/capture-signal.sh
+          test -f "$root/.claude/projects/$slug/.aprende-signals.md" \
+            || { echo "capture-signal.sh mis-slugged the underscore path"; exit 1; }
+          grep -q "error-from-Bash" "$root/.claude/projects/$slug/.aprende-signals.md"
+          echo "underscore path slugged correctly to $slug"

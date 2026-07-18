@@ -17,7 +17,10 @@ project_dir="${CLAUDE_PROJECT_DIR:-${PWD:-/tmp}}"
 case "$project_dir" in
   ""|"/"|" "*) exit 0 ;;
 esac
-slug=$(printf '%s' "$project_dir" | sed 's|/|-|g')
+# Same non-alphanumeric -> '-' slug convention Claude Code uses (see
+# capture-signal.sh). A '/'-only replacement mis-slugs on Windows and on any
+# path containing '_', ':' etc., so the reminder would check the wrong file.
+slug=$(printf '%s' "$project_dir" | sed 's/[^A-Za-z0-9]/-/g')
 slug="${slug%-}"
 
 signals_file="${HOME}/.claude/projects/${slug}/.aprende-signals.md"

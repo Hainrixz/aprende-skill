@@ -536,13 +536,21 @@ The memory folder is `~/.claude/projects/<slug>/memory/`. To get `<slug>`:
 La carpeta de memoria es `~/.claude/projects/<slug>/memory/`. Para obtener `<slug>`:
 
 1. Read `pwd` (the current working directory absolute path).
-2. Replace every `/` with `-`.
+2. Replace every character that is **not** a letter or digit (`A–Z`, `a–z`,
+   `0–9`) with `-`. This is Claude Code's own project-folder convention, so the
+   slug matches for **every** path — including Windows paths like
+   `D:/proyectos_python/...` and any path containing `_`, `.`, `:`, `\` etc.
+   (Replacing only `/` would mis-slug and read from the wrong folder.)
 3. If the result starts with `-`, that leading dash stays (matches the
    existing convention — `~/.claude/projects/-Users-soyenrique-Desktop-aprende-skill/`).
 
-Example: `pwd` = `/Users/soyenrique/Desktop/myproject`
+Example (macOS/Linux): `pwd` = `/Users/soyenrique/Desktop/myproject`
 → slug = `-Users-soyenrique-Desktop-myproject`
 → folder = `~/.claude/projects/-Users-soyenrique-Desktop-myproject/memory/`
+
+Example (Windows): `pwd` = `D:/proyectos_python/myproject`
+→ slug = `D--proyectos-python-myproject`
+→ folder = `~/.claude/projects/D--proyectos-python-myproject/memory/`
 
 If the folder does not exist, create it with `mkdir -p`. Also create
 `MEMORY.md` with a single-line header (`# Memory Index`) if it's missing.
