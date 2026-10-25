@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Enrique Rocha (@soyenriquerocha)
+# SPDX-License-Identifier: MIT
+# id: er-dc0cc4e8
 # aprende — PostToolUse signal capture
 #
 # Reads the hook JSON payload from stdin and appends a signal record to

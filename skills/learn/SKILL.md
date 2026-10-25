@@ -16,6 +16,7 @@ allowed-tools:
   - Bash
   - AskUserQuestion
 ---
+<!-- Copyright (c) 2026 Enrique Rocha (@soyenriquerocha) · tododeia.com · id er-dc0cc4e8 -->
 
 # `learn` — English alias for `/aprende`
 

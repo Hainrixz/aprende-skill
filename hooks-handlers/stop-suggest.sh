@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Enrique Rocha (@soyenriquerocha)
+# SPDX-License-Identifier: MIT
+# id: er-dc0cc4e8
 # aprende — Stop hook reminder
 #
 # At session end, check whether /aprende has signals to process. If so, emit

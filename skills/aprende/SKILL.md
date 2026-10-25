@@ -23,6 +23,7 @@ allowed-tools:
   - Bash
   - AskUserQuestion
 ---
+<!-- Copyright (c) 2026 Enrique Rocha (@soyenriquerocha) · tododeia.com · id er-dc0cc4e8 -->
 
 # `aprende` — Learn from this conversation / Aprende de esta conversación
 
