@@ -17,7 +17,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · SemVer.
 - `commands/aprende.md` — the main `/aprende` slash command file (without
   it the skill could only be invoked via natural-language triggers).
 - `.claude-plugin/marketplace.json` — registers the plugin so
-  `/plugin marketplace add Hainrixz/aprende-skill` actually resolves.
+  `/plugin marketplace add soyenriquerocha/aprende-skill` actually resolves.
 - `--dry-run` flag: run all passes except Pass E for safe previewing.
 - `CONTRIBUTING.md`, `.github/ISSUE_TEMPLATE/` (false-positive, bug-report,
   feature-request), `.github/PULL_REQUEST_TEMPLATE.md`, `.github/FUNDING.yml`.
@@ -67,6 +67,6 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · SemVer.
 - Dual-write to `CLAUDE.md` + `AGENTS.md` for cross-tool compatibility.
 - 3 example fixtures with expected outputs.
 
-[Unreleased]: https://github.com/Hainrixz/aprende-skill/compare/v0.1.1...HEAD
-[0.1.1]: https://github.com/Hainrixz/aprende-skill/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/Hainrixz/aprende-skill/releases/tag/v0.1.0
+[Unreleased]: https://github.com/soyenriquerocha/aprende-skill/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/soyenriquerocha/aprende-skill/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/soyenriquerocha/aprende-skill/releases/tag/v0.1.0

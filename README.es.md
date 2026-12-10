@@ -8,10 +8,10 @@
 
 **Un skill comunitario para Claude Code y Codex que ayuda a tu agente a aprender de sus errores — y a no repetirlos.**
 
-[![CI](https://github.com/Hainrixz/aprende-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/Hainrixz/aprende-skill/actions/workflows/validate.yml)
+[![CI](https://github.com/soyenriquerocha/aprende-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/soyenriquerocha/aprende-skill/actions/workflows/validate.yml)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-2.0%2B-blue)](https://claude.com/claude-code)
-[![Compatible con Codex](https://img.shields.io/badge/Codex-compatible-green)](https://github.com/Hainrixz/aprende-skill)
+[![Compatible con Codex](https://img.shields.io/badge/Codex-compatible-green)](https://github.com/soyenriquerocha/aprende-skill)
 [![Hecho por tododeia](https://img.shields.io/badge/Hecho_por-tododeia-ff69b4)](https://www.tododeia.com)
 [![PRs bienvenidos](https://img.shields.io/badge/PRs-bienvenidos-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -99,7 +99,7 @@ responder cuatro preguntas:
 
 Desde dentro de Claude Code:
 ```
-/plugin marketplace add Hainrixz/aprende-skill
+/plugin marketplace add soyenriquerocha/aprende-skill
 /plugin install aprende@aprende-skill
 ```
 
@@ -110,7 +110,7 @@ vienen **activos por defecto** (ver disclosure abajo).
 
 Clona el repo y copia la carpeta del skill:
 ```bash
-git clone https://github.com/Hainrixz/aprende-skill.git
+git clone https://github.com/soyenriquerocha/aprende-skill.git
 cp -r aprende-skill/skills/aprende ~/.claude/skills/
 cp -r aprende-skill/skills/learn ~/.claude/skills/   # alias inglés (opcional)
 ```
@@ -328,9 +328,9 @@ MIT — ver [LICENSE](LICENSE).
 
 ### Hecho con disciplina contra los falsos positivos.
 
-**Construido por [tododeia](https://www.tododeia.com) · Mantenido por [@Hainrixz](https://github.com/Hainrixz)**
+**Construido por [tododeia](https://www.tododeia.com) · Mantenido por [@soyenriquerocha](https://github.com/soyenriquerocha)**
 
-Si `aprende` te salvó de repetir un error, [⭐ dale una estrella al repo](https://github.com/Hainrixz/aprende-skill) y compártelo con alguien cuyo agente sigue haciendo lo mismo mal.
+Si `aprende` te salvó de repetir un error, [⭐ dale una estrella al repo](https://github.com/soyenriquerocha/aprende-skill) y compártelo con alguien cuyo agente sigue haciendo lo mismo mal.
 
 🌎 &nbsp;**[Read in English →](README.md)**
 

@@ -43,7 +43,7 @@ ayude a detectarlos o prevenirlos es oro.
 ## Local development / Desarrollo local
 
 ```bash
-git clone https://github.com/Hainrixz/aprende-skill.git
+git clone https://github.com/soyenriquerocha/aprende-skill.git
 cd aprende-skill
 
 # Install the skill manually for testing.

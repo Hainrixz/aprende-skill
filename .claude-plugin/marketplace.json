@@ -1,12 +1,12 @@
 {
   "name": "aprende-skill",
   "owner": {
-    "name": "Hainrixz",
-    "url": "https://github.com/Hainrixz"
+    "name": "soyenriquerocha",
+    "url": "https://github.com/soyenriquerocha"
   },
   "metadata": {
     "description": "EN: Community marketplace for the aprende plugin — a learning skill that turns conversations into durable learnings (memories, anti-pattern lessons, skill stubs, project-docs) with confirmation-first writes. ES: Marketplace comunitario para el plugin aprende — un skill de aprendizaje que convierte conversaciones en aprendizajes durables con confirmación primero.",
-    "homepage": "https://github.com/Hainrixz/aprende-skill",
+    "homepage": "https://github.com/soyenriquerocha/aprende-skill",
     "website": "https://www.tododeia.com"
   },
   "plugins": [
@@ -27,11 +27,11 @@
         "codex"
       ],
       "author": {
-        "name": "Hainrixz",
-        "url": "https://github.com/Hainrixz"
+        "name": "soyenriquerocha",
+        "url": "https://github.com/soyenriquerocha"
       },
       "license": "MIT",
-      "homepage": "https://github.com/Hainrixz/aprende-skill"
+      "homepage": "https://github.com/soyenriquerocha/aprende-skill"
     }
   ]
 }
